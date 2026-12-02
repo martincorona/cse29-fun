@@ -10,3 +10,6 @@ here's a website for when you need to [look busy](https://www.lookingbusy.com/)
 <summary>do not click</summary>
 you clicked it. now you have to go touch grass 🌱
 </details>
+
+
+[secret page](page2.md)
